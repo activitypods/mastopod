@@ -14,21 +14,22 @@ node_modules
 # misc
 .DS_Store
 /frontend/.env.local
-/middleware/.env.local
 
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-/frontend/.yalc
+.yalc
+/frontend/build
 /frontend/dist
 yalc.lock
 
 .idea
 
 /data
-/data.*
 /logs
 
 .env.local
 .env.*.local
+.env
+*.local.md

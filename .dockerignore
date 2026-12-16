@@ -1,5 +1,7 @@
+.git
 **/node_modules
+**/dist
+data
+.env
 **/.env.local
-
-frontend/.yalc
-frontend/yalc.lock
+*.local.md

@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  background-color: #dddddd;
+}
+
+.ant-layout {
+  background-color: #dddddd;
+}
+
+.app-gradient {
+  background: radial-gradient(circle at 50% 8em, #74a6f0 0%, #a7c340 100%);
+}
+
+.app-container {
+  /* In the flex column of the antd Layout, the auto margins would shrink it */
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.app-active {
+  color: #a7c340 !important;
+}
+
+/* Content of the posts, which comes from other servers */
+.app-content {
+  color: rgba(0, 0, 0, 0.88);
+  overflow-wrap: anywhere;
+}
+
+.app-content p {
+  margin: 0 0 8px;
+}
+
+.app-content p:last-child {
+  margin-bottom: 0;
+}
+
+.app-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.app-content .mention,
+.app-editor .mention {
+  font-style: italic;
+  color: #5b7a1a;
+}
+
+.app-content-link,
+.app-content-link:hover {
+  color: inherit;
+}
+
+.app-article {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 16px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.app-editor .tiptap {
+  min-height: 91px;
+  padding: 8px 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  outline: none;
+  font-size: 16px;
+}
+
+.app-editor .tiptap:focus {
+  border-color: #203142;
+}
+
+.app-editor .tiptap p {
+  margin: 0;
+}
+
+.app-editor .tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  height: 0;
+}
+
+.app-mentions {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.05),
+    0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 4px;
+  font-size: 0.9rem;
+}
+
+.app-mentions button,
+.app-mentions div {
+  display: block;
+  width: 100%;
+  padding: 4px 8px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.app-mentions button.selected {
+  border-color: #000;
+}

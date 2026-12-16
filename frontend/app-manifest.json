@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/@activitypods/app-manifest/schema.json",
+  "name": "Mastopod",
+  "description": {
+    "en": "A Mastodon-compatible app that saves all data in your Pod",
+    "fr": "Une appli compatible avec Mastodon qui enregistre tout dans votre Pod"
+  },
+  "thumbnail": "logo192.png",
+  "supportedLocales": ["en", "fr"],
+  "accessNeeds": {
+    "@user": {
+      "required": [
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/as/Note",
+          "accessMode": ["acl:Read", "acl:Write"]
+        },
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/as/Video",
+          "accessMode": ["acl:Read"]
+        },
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/as/Article",
+          "accessMode": ["acl:Read"]
+        },
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/as/Event",
+          "accessMode": ["acl:Read"]
+        },
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/as/Profile",
+          "accessMode": ["acl:Read"]
+        },
+        {
+          "shapeTreeUri": "https://shapes.activitypods.org/shapetrees/File",
+          "accessMode": ["acl:Read", "acl:Write"]
+        },
+        "apods:ReadInbox",
+        "apods:ReadOutbox",
+        "apods:PostOutbox"
+      ]
+    }
+  }
+}

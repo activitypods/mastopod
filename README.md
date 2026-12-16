@@ -4,39 +4,44 @@
 
 A Mastodon-compatible app that saves all data on your Pod.
 
-Built on the [ActivityPods](https://activitypods.org) framework.
+Built on the [ActivityPods](https://activitypods.org) framework. The agent stores no data, only its key and the users who registered the app (in `data/`).
 
-## Commands
+The app depends on features which are only available on the `next` branch of ActivityPods (`2.4.0-next.*` versions).
 
-### For development
+## Requirements
 
-`make start` Starts the activitypods provider using a docker-compose file. This includes the activitypods backend and frontend server, the fuseki db, mailcatcher, redis, and arena.
+- Node 24 and Yarn 1
+- Docker
 
-`make stop` Stops and removes all containers for the activitypods provider.
+## Run the Pod provider
 
-`make config` Prints the config with the `.env`-file-provided environment variables filled.
+```bash
+docker compose up -d
+```
 
-`make logs-activitypods` Prints the activitypods provider logs.
+The `docker-compose.yml` file runs the Pod provider from the `activitypods/backend:next` and `activitypods/frontend:next` images, with Oxigraph, Redis and Mailcatcher. The backend is available on http://localhost:3000 and the frontend on http://localhost:5000. The backend uses the host network, to reach the app on `localhost` (Linux only). The emails sent by the Pod provider can be read on http://localhost:1080.
 
-`make attach-activitypods` Attaches to the [moleculer](https://moleculer.services/) repl of the activitypods backend.
+## Run the app
 
-### For production
+```bash
+cp .env.example .env
+yarn install
+yarn run dev
+```
 
-`make build-prod` Builds the activitypods provider images for production. In addition to the dev images, this includes a traefik reverse proxy.
+The app is available on http://localhost:4005. Always use this URL, not the Vite port: the agent serves the client ID (`/app.json`) and the frontend.
 
-`make start-prod` Starts the activitypods provider containers for production.
+## Deploy with Docker
 
-`make stop-prod` Stops and removes running activitypods provider containers.
+```bash
+docker build -t mastopod \
+  --build-arg PUBLIC_URL=https://mastopod.com \
+  --build-arg VITE_POD_PROVIDER_URL=https://mypod.store \
+  .
+docker run -d -p 4000:4000 -v ./data:/data -e PUBLIC_URL=https://mastopod.com mastopod
+```
 
-`make config-prod` Prints the config with the `.env`-file-provided environment variables filled.
-
-`make attach-backend-prod` Attaches to the [moleculer](https://moleculer.services/) repl of the activitypods backend.
-
-### With Coolify
-
-[`docker-compose.coolify.yml`](./docker-compose.coolify.yml) lets [Coolify](https://coolify.io) build and run the app straight from this repository (build pack _Docker Compose_). The backend reaches a Fuseki shared with other apps through the external `coolify` network, and each stack gets its own Redis. The variables to set in Coolify (`SPARQL_ENDPOINT`, `JENA_PASSWORD`, `POD_PROVIDER_BASE_URL`...) are listed at the top of the file. Set `MAIN_DATASET` and `SETTINGS_DATASET` to keep existing datasets (e.g. `mastopod` / `settings-mastopod`).
-
-The frontend URLs are inlined by Vite at build time, so the domains must be set in Coolify before the first deployment.
+`PUBLIC_URL` is needed at build time (the client ID is generated with it) and at runtime. The `VITE_*` variables (see `.env.example`) are only read at build time. The `/data` volume keeps the agent key and the users who registered the app: back it up.
 
 ## Funding
 
