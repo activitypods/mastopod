@@ -2,12 +2,12 @@
 # yarn lockfile v1
 
 
-"@activitypods/agent@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@activitypods/agent/-/agent-2.4.0.tgz#ab7333eb17b85a7fdcf867ee7f763ee7c75de989"
-  integrity sha512-23sAPsxHBsoYcwIl3yeaD33NxBu8Xghraf/Z28dLPNVhEW92Rlhr1pcMC/Y61ivBcmCT2+WhwRUuG1z+DwZenA==
+"@activitypods/agent@2.4.1":
+  version "2.4.1"
+  resolved "https://registry.yarnpkg.com/@activitypods/agent/-/agent-2.4.1.tgz#ea3cffed65865a122599c73047d855473308d2c7"
+  integrity sha512-cZ+kYbRltAxWhLvNaG4nQw1qJ9HpKUCa+KmgJf+R2Ufd3Ft24RcKsirjj8N3gdRIqkvK6Bzv/UX2ThDRpNJsYQ==
   dependencies:
-    "@activitypods/app-manifest" "2.4.0"
+    "@activitypods/app-manifest" "2.4.1"
     "@rdfjs/data-model" "^2.1.1"
     "@rdfjs/types" "^2.0.1"
     express "^5.1.0"
@@ -17,30 +17,30 @@
     moleculer-web "^0.10.7"
     speakingurl "^14.0.1"
 
-"@activitypods/app-manifest@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@activitypods/app-manifest/-/app-manifest-2.4.0.tgz#3ed92c85e8731d8eea3ae948b9a2d617e895f023"
-  integrity sha512-U1j/y0LihXu6F6M7l+sgB9gcPhYmfiHbcnVevRqjEewFDx/vB6Cy6c2DQmMBjR3b84UK0E8vZbPIl/qzb/34kg==
+"@activitypods/app-manifest@2.4.1":
+  version "2.4.1"
+  resolved "https://registry.yarnpkg.com/@activitypods/app-manifest/-/app-manifest-2.4.1.tgz#954bcea0abd9802a191996019c12fe3cb0c14d12"
+  integrity sha512-nD9MUQZU7hx2Vq6cL8ezX3OBxQ49JbZPLekUHGht0BAAOEUaMJKzXhFaS89XE9EMH/Sc63B6A5A+YmYXUgvWMQ==
 
-"@activitypods/refine-antd@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@activitypods/refine-antd/-/refine-antd-2.4.0.tgz#b8734bad888dee4c9f169880a011a502b91897c6"
-  integrity sha512-CwyGoApLadlbLoKmIjZx1E9wY2UJ3qyc7TcU4u/Qm7P9u4GErFzThivUfFEWJin9t3dZoI7KzEuAIiom54zM4g==
+"@activitypods/refine-antd@2.4.1":
+  version "2.4.1"
+  resolved "https://registry.yarnpkg.com/@activitypods/refine-antd/-/refine-antd-2.4.1.tgz#1389d40e9cf0fed39a2597f76d9522a3115b49b0"
+  integrity sha512-WCBam8iLXGik85jUp8z9dQEtTxTASMnBwiPk1Vkh6KVxPOVL8etwP6Ct1o7Pu1g1MhGhXrqI4KgOdGBnLYxYdw==
   dependencies:
-    "@activitypods/refine-hooks" "2.4.0"
-    "@activitypods/refine-providers" "2.4.0"
+    "@activitypods/refine-hooks" "2.4.1"
+    "@activitypods/refine-providers" "2.4.1"
 
-"@activitypods/refine-hooks@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@activitypods/refine-hooks/-/refine-hooks-2.4.0.tgz#54c002ef43dcbc34f63d8d44b34b956be4819649"
-  integrity sha512-gyikb7u/75PzzYucUyZpN4Z1EIHSQu/u6INzCLZDme3CnTXPqCoZC6xhgoEYXBdSdBmmSt2LMmndzSkoQ9L5Rw==
+"@activitypods/refine-hooks@2.4.1":
+  version "2.4.1"
+  resolved "https://registry.yarnpkg.com/@activitypods/refine-hooks/-/refine-hooks-2.4.1.tgz#7c836b15d45b2846df00a5af922bad98c276b1ad"
+  integrity sha512-M9TYcZNdVaiUaTnsgAcIdWTXea7J1ovYzbYU98UaoI8P4VTElP6JOZPyruXneSEoF5yMHL8Zp8yJe+hNtq3kEQ==
   dependencies:
-    "@activitypods/refine-providers" "2.4.0"
+    "@activitypods/refine-providers" "2.4.1"
 
-"@activitypods/refine-providers@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@activitypods/refine-providers/-/refine-providers-2.4.0.tgz#350558ec4e86891933e7d164c4335c276b8ed316"
-  integrity sha512-9g9gfZTcffVlHZVucn5c6nOsdUC8XYzvl+kadnxdonzzNI+3iMcJXnqQ/AnoT+42DbynFRDR9Z6+LnXCnnoMJg==
+"@activitypods/refine-providers@2.4.1":
+  version "2.4.1"
+  resolved "https://registry.yarnpkg.com/@activitypods/refine-providers/-/refine-providers-2.4.1.tgz#a9b9445841b92e3d4ae55a8f870251ababc6304d"
+  integrity sha512-5rzQFNrWRd5aEg9XEgdbXMNid7G1EXx5+zAjBgadRW4zohDs/GE5yZxGyMr/2SE4LnUz+jGbF0uQ/SoUAOR2nw==
   dependencies:
     http-link-header "^1.1.3"
     jsonld "^8.0.0"

@@ -9,9 +9,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@activitypods/refine-antd": "2.4.0",
-    "@activitypods/refine-hooks": "2.4.0",
-    "@activitypods/refine-providers": "2.4.0",
+    "@activitypods/refine-antd": "2.4.1",
+    "@activitypods/refine-hooks": "2.4.1",
+    "@activitypods/refine-providers": "2.4.1",
     "@ant-design/icons": "^5.5.1",
     "@ant-design/v5-patch-for-react-19": "^1.0.3",
     "@refinedev/antd": "^6.0.3",
@@ -37,7 +37,7 @@
     "tippy.js": "^6.3.7"
   },
   "devDependencies": {
-    "@activitypods/app-manifest": "2.4.0",
+    "@activitypods/app-manifest": "2.4.1",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.2.1",
