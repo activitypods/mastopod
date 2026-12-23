@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@activitypods/agent": "2.4.1",
+    "@activitypods/agent": "2.4.2",
     "moleculer": "^0.14.35"
   },
   "engines": {
