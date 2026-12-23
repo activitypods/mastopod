@@ -20,5 +20,6 @@ export const literal = (value: any): string | undefined =>
 /** URL of a link or image, given as a string or an object */
 export const urlOf = (value: any): string | undefined => {
   const first = Array.isArray(value) ? value[0] : value;
-  return typeof first === 'string' ? first : first?.href || urlOf(first?.url) || first?.id;
+  if (!first || typeof first === 'string') return first || undefined;
+  return first.href || urlOf(first.url) || first.id;
 };
